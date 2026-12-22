@@ -2,13 +2,15 @@
 
 A modified build of [LarpMoreBetter](https://github.com/larp-more-better/larp-more-better) (LMB) v0.8.1, a Windows x64 compatibility runtime for Xbox Series (GDK) titles, with a redesigned launcher, a setup program and engine changes ported from other GPL projects.
 
+**[Download JBG Launcher v0.8.1 for Windows x64](https://github.com/jbgwarrior/jbg-launcher/releases/download/v0.8.1/JBG-Launcher-v0.8.1.zip)** (201 MB) | [Release notes](https://github.com/jbgwarrior/jbg-launcher/releases/tag/v0.8.1)
+
 > **No game files or copyrighted game assets are included.** You must supply your own legally owned Xbox Series (GDK) title folder.
 
 This is an unofficial project. It is not affiliated with or endorsed by LMB, vodka or any game publisher.
 
 ## Install
 
-1. Download `JBG-Launcher-v0.8.1.zip` from this repository's Releases page and check its SHA-256 against the release notes.
+1. Download [`JBG-Launcher-v0.8.1.zip`](https://github.com/jbgwarrior/jbg-launcher/releases/download/v0.8.1/JBG-Launcher-v0.8.1.zip) and check its SHA-256 against the release notes.
 2. Extract it into a fresh folder.
 3. Run `jbg-setup.exe` to install, or run `larp-launcher.exe` directly.
 4. Select your game folder and press **Play**. **F10** opens the settings in the game.
